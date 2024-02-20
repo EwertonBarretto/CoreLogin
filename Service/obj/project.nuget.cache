@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "Nm1ce2J8Kg/sqUyDkyK3pTCWSz1tQli2dbV6hn7aFbMdJewXHNO/jTg66q4q1H2nG3YQIe8Lfx2PT3IARbAI1w==",
+  "dgSpecHash": "YXaLZyMaZCoUiZw3WJrsnrueZvvD11Onty2sxXgudT0S3W4RR8EWo9dZhXlgHGs2ALhNXxDX3iloralOD4yqEw==",
   "success": true,
   "projectFilePath": "F:\\Projetos\\CoreLogin\\Service\\Service.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\HOME\\.nuget\\packages\\fluentvalidation\\11.5.1\\fluentvalidation.11.5.1.nupkg.sha512",
+    "C:\\Users\\HOME\\.nuget\\packages\\fluentvalidation.aspnetcore\\11.3.0\\fluentvalidation.aspnetcore.11.3.0.nupkg.sha512",
+    "C:\\Users\\HOME\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\11.5.1\\fluentvalidation.dependencyinjectionextensions.11.5.1.nupkg.sha512",
+    "C:\\Users\\HOME\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\2.1.0\\microsoft.extensions.dependencyinjection.abstractions.2.1.0.nupkg.sha512"
+  ],
   "logs": []
 }

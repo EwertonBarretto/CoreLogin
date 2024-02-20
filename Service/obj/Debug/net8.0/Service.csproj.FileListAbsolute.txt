@@ -1,0 +1,16 @@
+F:\Projetos\CoreLogin\Service\bin\Debug\net8.0\Service.deps.json
+F:\Projetos\CoreLogin\Service\bin\Debug\net8.0\Service.dll
+F:\Projetos\CoreLogin\Service\bin\Debug\net8.0\Service.pdb
+F:\Projetos\CoreLogin\Service\bin\Debug\net8.0\Domain.dll
+F:\Projetos\CoreLogin\Service\bin\Debug\net8.0\Domain.pdb
+F:\Projetos\CoreLogin\Service\obj\Debug\net8.0\Service.csproj.AssemblyReference.cache
+F:\Projetos\CoreLogin\Service\obj\Debug\net8.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+F:\Projetos\CoreLogin\Service\obj\Debug\net8.0\Service.AssemblyInfoInputs.cache
+F:\Projetos\CoreLogin\Service\obj\Debug\net8.0\Service.AssemblyInfo.cs
+F:\Projetos\CoreLogin\Service\obj\Debug\net8.0\Service.csproj.CoreCompileInputs.cache
+F:\Projetos\CoreLogin\Service\obj\Debug\net8.0\Service.sourcelink.json
+F:\Projetos\CoreLogin\Service\obj\Debug\net8.0\Service.csproj.CopyComplete
+F:\Projetos\CoreLogin\Service\obj\Debug\net8.0\Service.dll
+F:\Projetos\CoreLogin\Service\obj\Debug\net8.0\refint\Service.dll
+F:\Projetos\CoreLogin\Service\obj\Debug\net8.0\Service.pdb
+F:\Projetos\CoreLogin\Service\obj\Debug\net8.0\ref\Service.dll

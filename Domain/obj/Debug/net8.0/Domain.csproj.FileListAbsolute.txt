@@ -1,0 +1,13 @@
+F:\Projetos\CoreLogin\Domain\bin\Debug\net8.0\Domain.deps.json
+F:\Projetos\CoreLogin\Domain\bin\Debug\net8.0\Domain.dll
+F:\Projetos\CoreLogin\Domain\bin\Debug\net8.0\Domain.pdb
+F:\Projetos\CoreLogin\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+F:\Projetos\CoreLogin\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\Projetos\CoreLogin\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+F:\Projetos\CoreLogin\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+F:\Projetos\CoreLogin\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+F:\Projetos\CoreLogin\Domain\obj\Debug\net8.0\Domain.sourcelink.json
+F:\Projetos\CoreLogin\Domain\obj\Debug\net8.0\Domain.dll
+F:\Projetos\CoreLogin\Domain\obj\Debug\net8.0\refint\Domain.dll
+F:\Projetos\CoreLogin\Domain\obj\Debug\net8.0\Domain.pdb
+F:\Projetos\CoreLogin\Domain\obj\Debug\net8.0\ref\Domain.dll
