@@ -20,3 +20,5 @@ F:\Projetos\CoreLogin\Infra.CrossCutting\obj\Debug\net8.0\Infra.CrossCutting.dll
 F:\Projetos\CoreLogin\Infra.CrossCutting\obj\Debug\net8.0\refint\Infra.CrossCutting.dll
 F:\Projetos\CoreLogin\Infra.CrossCutting\obj\Debug\net8.0\Infra.CrossCutting.pdb
 F:\Projetos\CoreLogin\Infra.CrossCutting\obj\Debug\net8.0\ref\Infra.CrossCutting.dll
+F:\Projetos\CoreLogin\Infra.CrossCutting\bin\Debug\net8.0\Infra.CrossCutting.runtimeconfig.json
+F:\Projetos\CoreLogin\Infra.CrossCutting\obj\Debug\net8.0\Infra.CrossCutting.genruntimeconfig.cache

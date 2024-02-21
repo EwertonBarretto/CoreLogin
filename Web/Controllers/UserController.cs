@@ -22,7 +22,7 @@ namespace WebPresentetion.Controllers
             //return Ok("OKK");
             IList<User> result = _userApp.Get();
 
-            return result is null ? NotFound() : Ok(result);
+            return result is null || !result.Any() ? NotFound() : Ok(result);
         }
     }
 }
