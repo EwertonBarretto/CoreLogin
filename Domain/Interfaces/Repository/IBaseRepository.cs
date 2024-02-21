@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Domain.Interfaces.AppServices
+namespace Domain.Interfaces.Repository
 {
     public interface IBaseRepository<TEntity> where TEntity : BaseEntity
     {

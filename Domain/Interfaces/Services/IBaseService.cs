@@ -6,7 +6,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Domain.Interfaces.AppServices
+namespace Domain.Interfaces.Services
 {
     public interface IBaseService<TEntity> where TEntity : BaseEntity
     {

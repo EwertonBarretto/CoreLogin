@@ -1,6 +1,8 @@
 using Application;
 using ApplicationService.Interfaces;
-using Domain.Interfaces.AppServices;
+using Domain.Interfaces.Repository;
+using Domain.Interfaces.Services;
+using Infra.CrossCutting;
 using Infra.Data.Context;
 using Infra.Data.Repository;
 using Microsoft.EntityFrameworkCore;
@@ -10,22 +12,25 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
-var connectionString = builder.Configuration.GetConnectionString("DefaultConection");
+builder.Services.AddServices(builder.Configuration);
 
-builder.Services.AddDbContext<MySqlDbContext>(options =>
-{
-    options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString));
-});
+//var connectionString = builder.Configuration.GetConnectionString("DefaultConection");
 
-// INTERFACE E REPOSITORIO
-builder.Services.AddScoped(typeof(IBaseRepository<>), typeof(BaseRepository<>));
+//builder.Services.AddDbContext<MySqlDbContext>(options =>
+//{
+//    options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString));
+//});
 
-//Services
-builder.Services.AddScoped(typeof(IBaseService<>), typeof(BaseService<>));
+//// INTERFACE E REPOSITORIO
+//builder.Services.AddScoped(typeof(IBaseRepository<>), typeof(BaseRepository<>));
+//builder.Services.AddScoped<IUserRepository, UserRepository>();
 
-// APPLICATION SERVICE
-builder.Services.AddScoped(typeof(IAppServiceBase<>), typeof(AppServiceBase<>));
-builder.Services.AddScoped<IUserAppService, UserAppService>();
+////Services
+//builder.Services.AddScoped(typeof(IBaseService<>), typeof(BaseService<>));
+
+//// APPLICATION SERVICE
+//builder.Services.AddScoped(typeof(IAppServiceBase<>), typeof(AppServiceBase<>));
+//builder.Services.AddScoped<IUserAppService, UserAppService>();
 
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle

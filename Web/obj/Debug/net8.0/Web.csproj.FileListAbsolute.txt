@@ -47,3 +47,5 @@ F:\Projetos\CoreLogin\Web\bin\Debug\net8.0\Infra.Data.dll
 F:\Projetos\CoreLogin\Web\bin\Debug\net8.0\Service.dll
 F:\Projetos\CoreLogin\Web\bin\Debug\net8.0\Infra.Data.pdb
 F:\Projetos\CoreLogin\Web\bin\Debug\net8.0\Service.pdb
+F:\Projetos\CoreLogin\Web\bin\Debug\net8.0\Infra.CrossCutting.dll
+F:\Projetos\CoreLogin\Web\bin\Debug\net8.0\Infra.CrossCutting.pdb

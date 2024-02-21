@@ -1,5 +1,5 @@
 ﻿using Domain.Entities;
-using Domain.Interfaces.AppServices;
+using Domain.Interfaces.Repository;
 using Infra.Data.Context;
 using Microsoft.EntityFrameworkCore;
 

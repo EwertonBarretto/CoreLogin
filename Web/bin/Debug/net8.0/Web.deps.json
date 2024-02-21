@@ -10,6 +10,7 @@
         "dependencies": {
           "ApplicationService": "1.0.0",
           "Domain": "1.0.0",
+          "Infra.CrossCutting": "1.0.0",
           "Infra.Data": "1.0.0",
           "Microsoft.EntityFrameworkCore": "8.0.0",
           "Service": "1.0.0",
@@ -216,6 +217,17 @@
           "Domain.dll": {}
         }
       },
+      "Infra.CrossCutting/1.0.0": {
+        "dependencies": {
+          "ApplicationService": "1.0.0",
+          "Domain": "1.0.0",
+          "Infra.Data": "1.0.0",
+          "Service": "1.0.0"
+        },
+        "runtime": {
+          "Infra.CrossCutting.dll": {}
+        }
+      },
       "Infra.Data/1.0.0": {
         "dependencies": {
           "Domain": "1.0.0",
@@ -416,6 +428,11 @@
       "sha512": ""
     },
     "Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Infra.CrossCutting/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

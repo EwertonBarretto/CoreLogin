@@ -1,6 +1,6 @@
 ﻿using ApplicationService.Interfaces;
 using Domain.Entities;
-using Domain.Interfaces.AppServices;
+using Domain.Interfaces.Services;
 using FluentValidation;
 
 namespace Application

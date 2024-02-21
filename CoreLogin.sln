@@ -13,15 +13,17 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "5-Infra.Data", "5-Infra.Dat
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2-ApplicationService", "2-ApplicationService", "{B9ECA82C-0AAD-4BC5-80A4-8B4768290CD8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Web", "Web\Web.csproj", "{51262757-BCF5-42BE-8EF7-2AAF76AE6648}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Web", "Web\Web.csproj", "{51262757-BCF5-42BE-8EF7-2AAF76AE6648}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Service", "Service\Service.csproj", "{BBF621EF-8E9E-4722-B0BF-DD92876DDCF9}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Service", "Service\Service.csproj", "{BBF621EF-8E9E-4722-B0BF-DD92876DDCF9}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infra.Data", "Infra.Data\Infra.Data.csproj", "{3AD4D7F4-1249-4547-A204-AEE6251DEEA6}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Infra.Data", "Infra.Data\Infra.Data.csproj", "{3AD4D7F4-1249-4547-A204-AEE6251DEEA6}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{68E645F6-3846-4A74-AD69-1C12BAFBC82F}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Domain", "Domain\Domain.csproj", "{68E645F6-3846-4A74-AD69-1C12BAFBC82F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApplicationService", "ApplicationService\ApplicationService.csproj", "{1FDC746D-91C6-42A5-8951-94361E19ABF1}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ApplicationService", "ApplicationService\ApplicationService.csproj", "{1FDC746D-91C6-42A5-8951-94361E19ABF1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infra.CrossCutting", "Infra.CrossCutting\Infra.CrossCutting.csproj", "{75B93C04-09D2-4674-BB0E-6A62E6F9DB1F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -49,6 +51,10 @@ Global
 		{1FDC746D-91C6-42A5-8951-94361E19ABF1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1FDC746D-91C6-42A5-8951-94361E19ABF1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1FDC746D-91C6-42A5-8951-94361E19ABF1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75B93C04-09D2-4674-BB0E-6A62E6F9DB1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75B93C04-09D2-4674-BB0E-6A62E6F9DB1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75B93C04-09D2-4674-BB0E-6A62E6F9DB1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75B93C04-09D2-4674-BB0E-6A62E6F9DB1F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -59,6 +65,7 @@ Global
 		{3AD4D7F4-1249-4547-A204-AEE6251DEEA6} = {D6D45969-AFCA-4311-AE30-35D2A559BDD4}
 		{68E645F6-3846-4A74-AD69-1C12BAFBC82F} = {EE2199F0-8963-4D90-8A0A-286EB1C81F2A}
 		{1FDC746D-91C6-42A5-8951-94361E19ABF1} = {B9ECA82C-0AAD-4BC5-80A4-8B4768290CD8}
+		{75B93C04-09D2-4674-BB0E-6A62E6F9DB1F} = {D6D45969-AFCA-4311-AE30-35D2A559BDD4}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {77FBE0CB-AE9F-43A4-BECF-47100B92E3A6}

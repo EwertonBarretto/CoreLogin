@@ -1,5 +1,6 @@
 ﻿using Domain.Entities;
-using Domain.Interfaces.AppServices;
+using Domain.Interfaces.Repository;
+using Domain.Interfaces.Services;
 using FluentValidation;
 using System;
 using System.Collections.Generic;

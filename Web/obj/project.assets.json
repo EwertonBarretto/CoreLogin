@@ -431,6 +431,22 @@
           "bin/placeholder/Domain.dll": {}
         }
       },
+      "Infra.CrossCutting/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "ApplicationService": "1.0.0",
+          "Domain": "1.0.0",
+          "Infra.Data": "1.0.0",
+          "Service": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Infra.CrossCutting.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Infra.CrossCutting.dll": {}
+        }
+      },
       "Infra.Data/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
@@ -1297,6 +1313,11 @@
       "path": "../Domain/Domain.csproj",
       "msbuildProject": "../Domain/Domain.csproj"
     },
+    "Infra.CrossCutting/1.0.0": {
+      "type": "project",
+      "path": "../Infra.CrossCutting/Infra.CrossCutting.csproj",
+      "msbuildProject": "../Infra.CrossCutting/Infra.CrossCutting.csproj"
+    },
     "Infra.Data/1.0.0": {
       "type": "project",
       "path": "../Infra.Data/Infra.Data.csproj",
@@ -1312,6 +1333,7 @@
     "net8.0": [
       "ApplicationService >= 1.0.0",
       "Domain >= 1.0.0",
+      "Infra.CrossCutting >= 1.0.0",
       "Infra.Data >= 1.0.0",
       "Microsoft.EntityFrameworkCore >= 8.0.0",
       "Service >= 1.0.0",
@@ -1350,6 +1372,9 @@
             },
             "F:\\Projetos\\CoreLogin\\Domain\\Domain.csproj": {
               "projectPath": "F:\\Projetos\\CoreLogin\\Domain\\Domain.csproj"
+            },
+            "F:\\Projetos\\CoreLogin\\Infra.CrossCutting\\Infra.CrossCutting.csproj": {
+              "projectPath": "F:\\Projetos\\CoreLogin\\Infra.CrossCutting\\Infra.CrossCutting.csproj"
             },
             "F:\\Projetos\\CoreLogin\\Infra.Data\\Infra.Data.csproj": {
               "projectPath": "F:\\Projetos\\CoreLogin\\Infra.Data\\Infra.Data.csproj"
