@@ -1,28 +1,30 @@
 ﻿using ApplicationService.Interfaces;
+using AutoMapper;
 using Domain.Entities;
 using Microsoft.AspNetCore.Mvc;
+using WebPresentetion.ViewModel;
 
 namespace WebPresentetion.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    //[ApiExplorerSettings(IgnoreApi = true)]
     public class UserController : ControllerBase
     {
         private readonly IUserAppService _userApp;
+        private readonly IMapper _mapper;
 
-        public UserController(IUserAppService userApp)
+        public UserController(IUserAppService userApp, IMapper mapper)
         {
+            _mapper = mapper;
             _userApp = userApp;
         }
 
         [HttpGet]
         public IActionResult Get()
         {
-            //return Ok("OKK");
             IList<User> result = _userApp.Get();
-
-            return result is null || !result.Any() ? NotFound() : Ok(result);
+                        
+            return result is null || !result.Any() ? NotFound() : Ok(_mapper.Map<UserViewModel>(result));
         }
     }
 }

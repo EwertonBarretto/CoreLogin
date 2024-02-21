@@ -7,30 +7,14 @@ using Infra.Data.Context;
 using Infra.Data.Repository;
 using Microsoft.EntityFrameworkCore;
 using Service.Services;
+using Web.Mappings;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
 builder.Services.AddServices(builder.Configuration);
-
-//var connectionString = builder.Configuration.GetConnectionString("DefaultConection");
-
-//builder.Services.AddDbContext<MySqlDbContext>(options =>
-//{
-//    options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString));
-//});
-
-//// INTERFACE E REPOSITORIO
-//builder.Services.AddScoped(typeof(IBaseRepository<>), typeof(BaseRepository<>));
-//builder.Services.AddScoped<IUserRepository, UserRepository>();
-
-////Services
-//builder.Services.AddScoped(typeof(IBaseService<>), typeof(BaseService<>));
-
-//// APPLICATION SERVICE
-//builder.Services.AddScoped(typeof(IAppServiceBase<>), typeof(AppServiceBase<>));
-//builder.Services.AddScoped<IUserAppService, UserAppService>();
+builder.Services.AddAutoMapper(typeof(Mapper));
 
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
