@@ -7,7 +7,8 @@ using System.Threading.Tasks;
 
 namespace Domain.Interfaces.Repository
 {
-    public interface IUserRepository
+    public interface IUserRepository : IBaseRepository<User>
     {
+        Task<User> GetByEmail(string Email);
     }
 }

@@ -12,29 +12,29 @@ namespace Application
         {
             _serviceBase = serviceBase;
         }
-        public TEntity Add<TValidator>(TEntity obj) where TValidator : AbstractValidator<TEntity>
+        public async Task<TEntity> Add<TValidator>(TEntity obj) where TValidator : AbstractValidator<TEntity>
         {
-            return _serviceBase.Add<TValidator>(obj);
+            return await _serviceBase.Add<TValidator>(obj);
         }
 
-        public void Delete(int id)
+        public async void Delete(int id)
         {
-            _serviceBase.Delete(id);
+            await _serviceBase.Delete(id);
         }
 
-        public IList<TEntity> Get()
+        public async Task<IList<TEntity>> Get()
         {
-            return _serviceBase.Get();
+            return await _serviceBase.Get();
         }
 
-        public TEntity GetById(int id)
+        public async Task<TEntity> GetById(int id)
         {
-            return _serviceBase.GetById(id);
+            return await _serviceBase.GetById(id);
         }
 
-        public TEntity Update<TValidator>(TEntity obj) where TValidator : AbstractValidator<TEntity>
+        public async Task<TEntity> Update<TValidator>(TEntity obj) where TValidator : AbstractValidator<TEntity>
         {
-            return _serviceBase.Update<TValidator>(obj);
+            return await _serviceBase.Update<TValidator>(obj);
         }
     }
 }

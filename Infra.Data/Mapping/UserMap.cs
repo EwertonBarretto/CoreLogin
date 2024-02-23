@@ -29,6 +29,24 @@ namespace Infra.Data.Mapping
                 .IsRequired()
                 .HasColumnName("Password")
                 .HasColumnType("varchar(100)");
+
+            builder.Property(prop => prop.Salt)
+                .HasConversion(prop => prop, prop => prop)
+                .IsRequired()
+                .HasColumnName("Salt")
+                .HasColumnType("varbinary(maxlength)");
+
+            builder.Property(prop => prop.Dt_Birth)
+                .HasConversion(prop => prop, prop => prop)
+                .IsRequired()
+                .HasColumnName("Dt_Birth")
+                .HasColumnType("datetime");
+
+            builder.Property(prop => prop.Phone)
+                .HasConversion(prop => prop, prop => prop)
+                .IsRequired()
+                .HasColumnName("Phone")
+                .HasColumnType("varchar(20)");
         }
     }
 }

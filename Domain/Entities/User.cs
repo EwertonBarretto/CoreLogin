@@ -14,8 +14,10 @@ namespace Domain.Entities
 
         public string Password { get; set; }
 
-        public string Dt_Birth { get; set; }
+        public byte[] Salt { get; set; }
 
-        public int Phone { get; set; }
+        public DateTime Dt_Birth { get; set; }
+
+        public string Phone { get; set; }
     }
 }

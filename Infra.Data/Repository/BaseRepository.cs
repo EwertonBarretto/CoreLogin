@@ -2,6 +2,7 @@
 using Domain.Interfaces.Repository;
 using Infra.Data.Context;
 using Microsoft.EntityFrameworkCore;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Infra.Data.Repository
 {
@@ -13,28 +14,28 @@ namespace Infra.Data.Repository
         {
             _mySqlDbContext = mySqlDbContext;
         }
-        public void Insert(TEntity obj)
+        public async Task Insert(TEntity obj)
         {
-            _mySqlDbContext.Set<TEntity>().Add(obj);
-            _mySqlDbContext.SaveChanges();
+            await _mySqlDbContext.Set<TEntity>().AddAsync(obj);
+            await _mySqlDbContext.SaveChangesAsync();
         }
 
-        public void Update(TEntity obj)
+        public async Task Update(TEntity obj)
         {
             _mySqlDbContext.Entry(obj).State = EntityState.Modified;
-            _mySqlDbContext.SaveChanges();
+            await _mySqlDbContext.SaveChangesAsync();
         }
 
-        public void Delete(int id)
+        public async Task Delete(int id)
         {
-            _mySqlDbContext.Set<TEntity>().Remove(Select(id));
-            _mySqlDbContext.SaveChanges();
+            _mySqlDbContext.Set<TEntity>().Remove(await GetById(id));
+            await _mySqlDbContext.SaveChangesAsync();
         }
 
-        public IList<TEntity> Select() =>
-            _mySqlDbContext.Set<TEntity>().ToList();
+        public async Task<IList<TEntity>> Get() =>
+            await _mySqlDbContext.Set<TEntity>().ToListAsync();
 
-        public TEntity Select(int id) =>
-            _mySqlDbContext.Set<TEntity>().Find(id);
+        public async Task<TEntity> GetById(int id) =>
+            await _mySqlDbContext.Set<TEntity>().FindAsync(id);
     }
 }

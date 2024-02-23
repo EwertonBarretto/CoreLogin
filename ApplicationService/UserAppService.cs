@@ -6,8 +6,20 @@ namespace Application
 {
     public class UserAppService : AppServiceBase<User>, IUserAppService
     {
-        public UserAppService(IBaseService<User> serviceBase) : base(serviceBase)
+        private readonly IUserService _userService;
+        public UserAppService(IBaseService<User> serviceBase, IUserService userService) : base(serviceBase)
         {
+            _userService = userService;
+        }
+
+        public async Task Register(User user)
+        {
+            await _userService.Register(user);
+        }
+
+        public async Task Update(User user)
+        {
+            await _userService.Update(user);
         }
     }
 }

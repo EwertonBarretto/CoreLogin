@@ -1,17 +1,28 @@
-﻿namespace WebPresentetion.ViewModel
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace WebPresentetion.ViewModel
 {
     public class UserViewModel
     {
-        public int Id { get; set; }
-
+        [Required]
+        [MaxLength(100)]
         public string Name { get; set; }
 
+        [Required]
+        [MaxLength(100)]
         public string Email { get; set; }
 
+        [Required]
+        [MinLength(8)]
         public string Password { get; set; }
 
+        public byte[] Salt { get; set; }
+
+        [Required]
         public DateTime Dt_Birth { get; set; }
 
-        public int Phone { get; set; }
+        [Required]
+        [MaxLength(20)]
+        public string Phone { get; set; }
     }
 }

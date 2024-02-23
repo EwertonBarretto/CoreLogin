@@ -108,3 +108,7 @@ packages/
 /Web/obj/project.assets.json
 /Web/obj/project.nuget.cache
 /Web/obj/Web.csproj.nuget.dgspec.json
+/Domain/obj/Debug/net8.0/Domain.csproj.CoreCompileInputs.cache
+/Infra.CrossCutting/obj/Debug/net8.0/Infra.CrossCutting.csproj.FileListAbsolute.txt
+/Infra.Data/obj/Debug/net8.0/Infra.Data.csproj.CoreCompileInputs.cache
+/Service/obj/Debug/net8.0/Service.csproj.CoreCompileInputs.cache
