@@ -7,5 +7,6 @@ namespace Domain.Interfaces.Services
         Task Register(User user);
         Task Update(User user);
         Task Remove(int id);
+        Task<bool> Login(int id, string password);
     }   
 }

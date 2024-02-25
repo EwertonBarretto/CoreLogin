@@ -1,6 +1,7 @@
 ﻿using Domain.Entities;
 using Domain.Interfaces.Repository;
 using Infra.Data.Context;
+using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -18,8 +19,8 @@ namespace Infra.Data.Repository
         public async Task<User> GetByEmail(string Email)
         {
             if (Email == null) return new User();
-            var result = await _mySqlDbContext.User.FindAsync(Email);
-            return result != null ? result : new User();
+            var result = await _mySqlDbContext.User.Where(w => w.Email.Equals(Email)).SingleOrDefaultAsync();
+            return result;
         }
     }
 }

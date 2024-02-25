@@ -5,6 +5,7 @@ using Microsoft.AspNetCore.Cryptography.KeyDerivation;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection.Metadata;
 using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
@@ -22,12 +23,13 @@ namespace Service.Services
         public async Task Register(User user)
         {
             if (user == null) throw new Exception("No User to create!");
-            
+
             User userBase = await _userRepository.GetByEmail(user.Email);
             if (userBase != null)
                 throw new Exception("Already exists User with the same Email!");
 
-            user.Password = EncryptPassword(user.Password, out var salt);
+            byte[] salt = GetSalt(new byte[128 / 8]);
+            user.Password = EncryptPassword(user.Password, salt);
             user.Salt = salt;
 
             try
@@ -73,6 +75,22 @@ namespace Service.Services
                 throw new Exception(ex.Message ?? (ex.InnerException?.Message?.ToString()));
             }
         }
+
+        public async Task<bool> Login(int id, string password)
+        {
+            User userBase = await _userRepository.GetById(id);
+
+            if (userBase == null)
+                return false;
+
+            string passEncript = EncryptPassword(password, userBase.Salt);
+
+            if (!userBase.Password.Equals(passEncript))
+                return false;
+            else
+                return true;
+        }
+
         private Byte[] GetSalt(byte[] salt)
         {
             using (var rng = RandomNumberGenerator.Create())
@@ -82,10 +100,8 @@ namespace Service.Services
             return salt;
         }
 
-        private string EncryptPassword(string senha, out byte[] salt)
+        private string EncryptPassword(string senha, byte[] salt)
         {
-            salt = GetSalt(new byte[128 / 8]);
-
             string passwordEncrypt = Convert.ToBase64String(KeyDerivation.Pbkdf2(
                 password: senha,
                 salt: salt,

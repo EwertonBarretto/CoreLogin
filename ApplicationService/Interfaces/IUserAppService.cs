@@ -6,5 +6,6 @@ namespace ApplicationService.Interfaces
     {
         Task Register(User user);
         Task Update(User user);
+        Task<bool> Login(int id, string password);
     }
 }

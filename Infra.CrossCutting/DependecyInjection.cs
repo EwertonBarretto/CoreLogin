@@ -29,6 +29,7 @@ namespace Infra.CrossCutting
             services.AddScoped<IUserRepository, UserRepository>();
 
             services.AddScoped(typeof(IBaseService<>), typeof(BaseService<>));
+            services.AddScoped<IUserService, UserService>();
 
             services.AddScoped(typeof(IAppServiceBase<>), typeof(AppServiceBase<>));
             services.AddScoped<IUserAppService, UserAppService>();

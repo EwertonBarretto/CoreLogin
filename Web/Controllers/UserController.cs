@@ -42,16 +42,16 @@ namespace WebPresentetion.Controllers
             }
         }
 
-        [HttpGet]
-        public async Task<IActionResult> Get()
+        [HttpGet("GetAll")]
+        public async Task<IActionResult> GetAll()
         {
             IList<User> result = await _userApp.Get();
 
             return result is null || !result.Any() ? NotFound() : Ok(_mapper.Map<List<UserViewModel>>(result));
         }
 
-        [HttpGet]
-        public async Task<IActionResult> Get(int id)
+        [HttpGet("getById")]
+        public async Task<IActionResult> GetById(int id)
         {
             User result = await _userApp.GetById(id);
 
@@ -70,6 +70,22 @@ namespace WebPresentetion.Controllers
             }
             catch (Exception ex)
             {
+                return BadRequest($"Failed to update user {ex.Message}");
+            }
+        }
+
+        [HttpPost("Login")]
+        public async Task<IActionResult> Login(int id, string password)
+        {
+            try
+            {
+                return Ok(await _userApp.Login(id, password));
+            }
+            catch (Exception ex)
+            {
+                if (ex.Message.Contains("found"))
+                    NotFound(ex.Message);
+
                 return BadRequest($"Failed to update user {ex.Message}");
             }
         }

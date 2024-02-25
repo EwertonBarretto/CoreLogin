@@ -16,12 +16,8 @@ namespace WebPresentetion.ViewModel
         [MinLength(8)]
         public string Password { get; set; }
 
-        public byte[] Salt { get; set; }
-
-        [Required]
         public DateTime Dt_Birth { get; set; }
 
-        [Required]
         [MaxLength(20)]
         public string Phone { get; set; }
     }

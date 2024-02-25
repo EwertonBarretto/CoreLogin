@@ -30,11 +30,11 @@ namespace Infra.Data.Mapping
                 .HasColumnName("Password")
                 .HasColumnType("varchar(100)");
 
-            builder.Property(prop => prop.Salt)
-                .HasConversion(prop => prop, prop => prop)
-                .IsRequired()
-                .HasColumnName("Salt")
-                .HasColumnType("varbinary(maxlength)");
+            //builder.Property(prop => prop.Salt)
+            //    .HasConversion(prop => prop, prop => prop)
+            //    .IsRequired()
+            //    .HasColumnName("Salt")
+            //    .HasColumnType("varbinary(maxlength)");
 
             builder.Property(prop => prop.Dt_Birth)
                 .HasConversion(prop => prop, prop => prop)

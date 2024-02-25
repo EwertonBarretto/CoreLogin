@@ -21,5 +21,10 @@ namespace Application
         {
             await _userService.Update(user);
         }
+
+        public async Task<bool> Login(int id, string password)
+        {
+            return await _userService.Login(id, password);
+        }
     }
 }
