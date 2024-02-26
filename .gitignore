@@ -112,3 +112,15 @@ packages/
 /Infra.CrossCutting/obj/Debug/net8.0/Infra.CrossCutting.csproj.FileListAbsolute.txt
 /Infra.Data/obj/Debug/net8.0/Infra.Data.csproj.CoreCompileInputs.cache
 /Service/obj/Debug/net8.0/Service.csproj.CoreCompileInputs.cache
+/ApplicationService/bin/Debug/net8.0/ApplicationService.deps.json
+/ApplicationService/obj/Debug/net8.0/ApplicationService.assets.cache
+/ApplicationService/obj/Debug/net8.0/ApplicationService.csproj.CoreCompileInputs.cache
+/ApplicationService/obj/ApplicationService.csproj.nuget.dgspec.json
+/ApplicationService/obj/project.assets.json
+/ApplicationService/obj/project.nuget.cache
+/Infra.CrossCutting/bin/Debug/net8.0/Infra.CrossCutting.deps.json
+/Infra.CrossCutting/obj/Debug/net8.0/Infra.CrossCutting.assets.cache
+/Infra.CrossCutting/obj/Debug/net8.0/Infra.CrossCutting.csproj.CoreCompileInputs.cache
+/Infra.CrossCutting/obj/Infra.CrossCutting.csproj.nuget.dgspec.json
+/Infra.CrossCutting/obj/project.assets.json
+/Infra.CrossCutting/obj/project.nuget.cache

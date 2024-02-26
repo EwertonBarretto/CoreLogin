@@ -1,8 +1,8 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace WebPresentetion.ViewModel
+namespace ApplicationService.DTO
 {
-    public class UserViewModel
+    public class UserDTO
     {
         [Required]
         [MaxLength(100)]

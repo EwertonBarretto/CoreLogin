@@ -1,13 +1,5 @@
-using Application;
-using ApplicationService.Interfaces;
-using Domain.Interfaces.Repository;
-using Domain.Interfaces.Services;
+using ApplicationService.Mappings;
 using Infra.CrossCutting;
-using Infra.Data.Context;
-using Infra.Data.Repository;
-using Microsoft.EntityFrameworkCore;
-using Service.Services;
-using Web.Mappings;
 
 var builder = WebApplication.CreateBuilder(args);
 

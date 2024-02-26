@@ -1,35 +1,28 @@
-﻿using ApplicationService.Interfaces;
+﻿using ApplicationService.DTO;
+using ApplicationService.Interfaces;
 using AutoMapper;
-using Domain.Entities;
 using Microsoft.AspNetCore.Mvc;
-using System.Diagnostics.CodeAnalysis;
-using WebPresentetion.ViewModel;
 
 namespace WebPresentetion.Controllers
 {
-    [Route("api/[controller]")]
+    [Route("[controller]")]
     [ApiController]
     public class UserController : ControllerBase
     {
         private readonly IUserAppService _userApp;
-        private readonly IMapper _mapper;
 
         public UserController(IUserAppService userApp, IMapper mapper)
         {
-            _mapper = mapper;
             _userApp = userApp;
         }
 
         [HttpPost]
-        [Route("register")]
-        public async Task<IActionResult> Post(UserViewModel newUserViewModel)
+        public async Task<IActionResult> Post(UserDTO newUser)
         {
-            if (newUserViewModel == null)
+            if (newUser == null)
             {
                 return BadRequest("All informations are required!");
             }
-
-            User newUser = _mapper.Map<User>(newUserViewModel);
 
             try
             {
@@ -42,30 +35,28 @@ namespace WebPresentetion.Controllers
             }
         }
 
-        [HttpGet("GetAll")]
+        [HttpGet]
         public async Task<IActionResult> GetAll()
         {
-            IList<User> result = await _userApp.Get();
+            IList<UserDTO> result = await _userApp.GetAll();
 
-            return result is null || !result.Any() ? NotFound() : Ok(_mapper.Map<List<UserViewModel>>(result));
+            return result is null || !result.Any() ? NotFound() : Ok((result));
         }
 
-        [HttpGet("getById")]
+        [HttpGet("GetById")]
         public async Task<IActionResult> GetById(int id)
         {
-            User result = await _userApp.GetById(id);
+            UserDTO result = await _userApp.GetUserById(id);
 
-            return result is null ? NotFound() : Ok(_mapper.Map<UserViewModel>(result));
+            return result is null ? NotFound() : Ok(result);
         }
 
         [HttpPut]
-        public async Task<IActionResult> Put(UserViewModel user)
+        public async Task<IActionResult> Put(UserDTO user)
         {
-            User userUpdate = _mapper.Map<User>(user);
-
             try
             {
-                await _userApp.Update(userUpdate);
+                await _userApp.Update(user);
                 return Ok();
             }
             catch (Exception ex)
